@@ -165,6 +165,16 @@ export default function WieBucheIch() {
             </div>
           ))}
         </div>
+
+        <div className="mt-3 md:mt-4 rounded-[20px] md:rounded-[22px] bg-white p-5 md:p-8 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+          <span className="text-[13px] md:text-[14px] uppercase tracking-[0.14em] text-brand font-semibold shrink-0">
+            Stornierung
+          </span>
+          <p className="text-[14.5px] md:text-[15.5px] leading-[1.55] text-ink-2">
+            Du kannst deine Buchung bis spätestens 48 Stunden vor Beginn
+            absagen. Danach ist eine Stornierung leider nicht mehr möglich.
+          </p>
+        </div>
       </div>
     </section>
   );
