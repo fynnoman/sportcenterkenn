@@ -112,6 +112,61 @@ export default function WieBucheIch() {
           </p>
         </div>
 
+        <div
+          role="note"
+          aria-label="Stornierungsbedingungen"
+          className="mb-4 md:mb-5 rounded-[20px] md:rounded-[22px] border-2 border-brand bg-brand-tint p-5 md:p-8 flex flex-col md:flex-row md:items-start gap-4 md:gap-7"
+        >
+          <div className="flex items-center gap-3 md:block shrink-0">
+            <span className="inline-flex h-11 w-11 md:h-14 md:w-14 items-center justify-center rounded-full bg-brand text-white">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="h-5 w-5 md:h-7 md:w-7"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9.5" />
+                <path d="M12 7v5.5l3.5 2" />
+              </svg>
+            </span>
+            <span className="md:hidden text-[13px] uppercase tracking-[0.14em] text-brand font-semibold">
+              Wichtig
+            </span>
+          </div>
+          <div className="flex-1">
+            <span className="hidden md:block text-[14px] uppercase tracking-[0.14em] text-brand font-semibold mb-1">
+              Wichtig
+            </span>
+            <h3 className="text-[22px] md:text-[30px] font-semibold tracking-[-0.02em] leading-tight text-brand-ink">
+              Stornierung bis 48 Stunden vor Beginn
+            </h3>
+            <ul className="mt-4 space-y-3 text-[16px] md:text-[18px] leading-[1.5] text-ink">
+              <li className="flex gap-3">
+                <span className="mt-[0.55em] h-2 w-2 shrink-0 rounded-full bg-brand" />
+                <span>
+                  Du kannst deine Buchung bis spätestens{" "}
+                  <strong className="font-semibold">48 Stunden vor Beginn</strong>{" "}
+                  kostenfrei absagen. Danach ist eine Stornierung nicht mehr
+                  möglich.
+                </span>
+              </li>
+              <li className="flex gap-3">
+                <span className="mt-[0.55em] h-2 w-2 shrink-0 rounded-full bg-brand" />
+                <span>
+                  Kurzfristige Buchungen, deren Termin in weniger als 48
+                  Stunden beginnt, sind{" "}
+                  <strong className="font-semibold">verbindlich</strong> und
+                  können nicht storniert werden.
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
         <div className="grid md:grid-cols-2 gap-3 md:gap-4">
           {rows.map((r) => (
             <div
@@ -166,15 +221,6 @@ export default function WieBucheIch() {
           ))}
         </div>
 
-        <div className="mt-3 md:mt-4 rounded-[20px] md:rounded-[22px] bg-white p-5 md:p-8 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
-          <span className="text-[13px] md:text-[14px] uppercase tracking-[0.14em] text-brand font-semibold shrink-0">
-            Stornierung
-          </span>
-          <p className="text-[14.5px] md:text-[15.5px] leading-[1.55] text-ink-2">
-            Du kannst deine Buchung bis spätestens 48 Stunden vor Beginn
-            absagen. Danach ist eine Stornierung leider nicht mehr möglich.
-          </p>
-        </div>
       </div>
     </section>
   );
